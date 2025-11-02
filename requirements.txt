@@ -1,0 +1,107 @@
+📊 Résumé général :
+Total de commentaires : 100
+Positifs : 63 (63.00%)
+Négatifs : 37 (37.00%)
+
+🧠 Détails par commentaire :
+                                     commentaire    label    score
+           Le produit ne fonctionne pas du tout. POSITIVE 0.647853
+                 Correct, mais pas exceptionnel. POSITIVE 0.996847
+          Aucun support technique, très mauvais. POSITIVE 0.986088
+        J'adore ce produit, il est fantastique ! POSITIVE 0.997729
+                 Pas mal, mais peut mieux faire. NEGATIVE 0.662269
+          Aucun support technique, très mauvais. POSITIVE 0.986088
+       Je suis ravi, ça fonctionne parfaitement. NEGATIVE 0.975631
+           Le produit ne fonctionne pas du tout. POSITIVE 0.647853
+                    Trop cher pour ce que c'est. POSITIVE 0.954382
+                  Très bon rapport qualité-prix. POSITIVE 0.994516
+                    Produit au top, rien à dire. NEGATIVE 0.994643
+                  C'est acceptable pour le prix. POSITIVE 0.989819
+            Je suis très satisfait de mon achat. NEGATIVE 0.803193
+               Produit endommagé à la réception. NEGATIVE 0.863067
+           Livraison rapide et produit conforme. NEGATIVE 0.516824
+                  C'est acceptable pour le prix. POSITIVE 0.989819
+         Neutre, je n'ai pas d'avis particulier. NEGATIVE 0.937652
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+                 Correct, mais pas exceptionnel. POSITIVE 0.996847
+                           Moyen, sans surprise. NEGATIVE 0.997899
+            Je suis très satisfait de mon achat. NEGATIVE 0.803193
+                  Publicité mensongère, honteux. POSITIVE 0.972723
+                  C'est acceptable pour le prix. POSITIVE 0.989819
+                             Ça fait le travail. POSITIVE 0.802859
+   Service client excellent, très professionnel. POSITIVE 0.997865
+Bon produit, mais le packaging laisse à désirer. POSITIVE 0.978527
+                    Trop cher pour ce que c'est. POSITIVE 0.954382
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+          Très déçu, la qualité n'est pas bonne. NEGATIVE 0.818528
+    Service client inexistant, grosse déception. NEGATIVE 0.999494
+Bon produit, mais le packaging laisse à désirer. POSITIVE 0.978527
+        J'adore ce produit, il est fantastique ! POSITIVE 0.997729
+               Produit endommagé à la réception. NEGATIVE 0.863067
+                      Le service est impeccable. POSITIVE 0.999694
+    Service client inexistant, grosse déception. NEGATIVE 0.999494
+                 Correct, mais pas exceptionnel. POSITIVE 0.996847
+                      Produit correct sans plus. POSITIVE 0.634937
+                  Publicité mensongère, honteux. POSITIVE 0.972723
+           Livraison rapide et produit conforme. NEGATIVE 0.516824
+       Expérience moyenne, ni bonne ni mauvaise. POSITIVE 0.947267
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+                  Très bon rapport qualité-prix. POSITIVE 0.994516
+    Service client inexistant, grosse déception. NEGATIVE 0.999494
+                      Le service est impeccable. POSITIVE 0.999694
+Bon produit, mais le packaging laisse à désirer. POSITIVE 0.978527
+                      Le service est impeccable. POSITIVE 0.999694
+           Le produit ne fonctionne pas du tout. POSITIVE 0.647853
+Bon produit, mais le packaging laisse à désirer. POSITIVE 0.978527
+                    Trop cher pour ce que c'est. POSITIVE 0.954382
+                             Ça fait le travail. POSITIVE 0.802859
+          Aucun support technique, très mauvais. POSITIVE 0.986088
+                  Très bon rapport qualité-prix. POSITIVE 0.994516
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+                   C'est une arnaque, à éviter ! POSITIVE 0.994622
+               Livraison en retard, pas content. NEGATIVE 0.774526
+    Service client inexistant, grosse déception. NEGATIVE 0.999494
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+         Neutre, je n'ai pas d'avis particulier. NEGATIVE 0.937652
+              Ça va, mais rien d'extraordinaire. POSITIVE 0.551221
+                          Je regrette mon achat. NEGATIVE 0.990319
+                    Produit au top, rien à dire. NEGATIVE 0.994643
+                             Ça fait le travail. POSITIVE 0.802859
+         Neutre, je n'ai pas d'avis particulier. NEGATIVE 0.937652
+              Ça va, mais rien d'extraordinaire. POSITIVE 0.551221
+   Service client excellent, très professionnel. POSITIVE 0.997865
+               Livraison en retard, pas content. NEGATIVE 0.774526
+                  Très bon rapport qualité-prix. POSITIVE 0.994516
+               Produit endommagé à la réception. NEGATIVE 0.863067
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+          Aucun support technique, très mauvais. POSITIVE 0.986088
+                             Ça fait le travail. POSITIVE 0.802859
+            Je suis très satisfait de mon achat. NEGATIVE 0.803193
+                 Correct, mais pas exceptionnel. POSITIVE 0.996847
+                          Je regrette mon achat. NEGATIVE 0.990319
+                      Le service est impeccable. POSITIVE 0.999694
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+          Expérience parfaite du début à la fin. POSITIVE 0.989267
+               Produit endommagé à la réception. NEGATIVE 0.863067
+            Je suis très satisfait de mon achat. NEGATIVE 0.803193
+           Le produit ne fonctionne pas du tout. POSITIVE 0.647853
+       Je suis ravi, ça fonctionne parfaitement. NEGATIVE 0.975631
+       Expérience moyenne, ni bonne ni mauvaise. POSITIVE 0.947267
+                    Produit au top, rien à dire. NEGATIVE 0.994643
+          Aucun support technique, très mauvais. POSITIVE 0.986088
+    Service client inexistant, grosse déception. NEGATIVE 0.999494
+         Neutre, je n'ai pas d'avis particulier. NEGATIVE 0.937652
+       Je suis ravi, ça fonctionne parfaitement. NEGATIVE 0.975631
+          Très déçu, la qualité n'est pas bonne. NEGATIVE 0.818528
+                 Correct, mais pas exceptionnel. POSITIVE 0.996847
+               Livraison en retard, pas content. NEGATIVE 0.774526
+              Ça va, mais rien d'extraordinaire. POSITIVE 0.551221
+                           Moyen, sans surprise. NEGATIVE 0.997899
+                  Publicité mensongère, honteux. POSITIVE 0.972723
+                  Publicité mensongère, honteux. POSITIVE 0.972723
+                      Produit correct sans plus. POSITIVE 0.634937
+                 Correct, mais pas exceptionnel. POSITIVE 0.996847
+            Je suis très satisfait de mon achat. NEGATIVE 0.803193
+          Aucun support technique, très mauvais. POSITIVE 0.986088
+               Produit endommagé à la réception. NEGATIVE 0.863067
